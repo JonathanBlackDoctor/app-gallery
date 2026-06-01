@@ -1,0 +1,78 @@
+[
+  {
+    "id": "habit-garden",
+    "name": "습관 정원",
+    "description": "습관을 기록하면 식물이 자라는 정원형 트래커",
+    "url": "https://jonathanblackdoctor.github.io/habit-garden/",
+    "preview": {
+      "video": "/app-gallery/previews/habit-garden.webm",
+      "gif": "/app-gallery/previews/habit-garden.gif",
+      "poster": "/app-gallery/previews/habit-garden.png"
+    },
+    "status": "public"
+  },
+  {
+    "id": "ear-trainer",
+    "name": "음감 훈련",
+    "description": "9가지 모드로 매일 5분, 귀를 단련하는 훈련 (반주자용)",
+    "url": "https://jonathanblackdoctor.github.io/ear-trainer/",
+    "preview": {
+      "video": "/app-gallery/previews/ear-trainer.webm",
+      "gif": "/app-gallery/previews/ear-trainer.gif",
+      "poster": "/app-gallery/previews/ear-trainer.png"
+    },
+    "status": "public"
+  },
+  {
+    "id": "beat-tracker",
+    "name": "비트키퍼",
+    "description": "연주 중인 소리를 듣고 BPM(템포)을 감지해 알려주는 도구",
+    "url": "https://jonathanblackdoctor.github.io/beat-tracker/",
+    "preview": {
+      "video": "/app-gallery/previews/beat-tracker.webm",
+      "gif": "/app-gallery/previews/beat-tracker.gif",
+      "poster": "/app-gallery/previews/beat-tracker.png"
+    },
+    "status": "public"
+  },
+  {
+    "id": "augmented-apple-game",
+    "name": "증강 사과게임",
+    "description": "합이 10인 사과를 담고 증강을 쌓아 겨루는 실시간 퍼즐 게임",
+    "url": "https://jonathanblackdoctor.github.io/augmented-apple-game/",
+    "preview": {
+      "video": "/app-gallery/previews/augmented-apple-game.webm",
+      "gif": "/app-gallery/previews/augmented-apple-game.gif",
+      "poster": "/app-gallery/previews/augmented-apple-game.png"
+    },
+    "status": "public"
+  },
+  {
+    "id": "medical-terminology",
+    "name": "의학용어 암기",
+    "description": "플래시카드와 퀴즈로 익히는 의학용어 암기장",
+    "url": "https://jonathanblackdoctor.github.io/medical-terminology/",
+    "preview": {
+      "video": "/app-gallery/previews/medical-terminology.webm",
+      "gif": "/app-gallery/previews/medical-terminology.gif",
+      "poster": "/app-gallery/previews/medical-terminology.png"
+    },
+    "status": "public"
+  },
+  {
+    "id": "cmf-synapse-2026",
+    "name": "2026 계명 CMF 시냅스",
+    "description": "비공개",
+    "url": "https://jonathanblackdoctor.github.io/cmf-synapse-2026/",
+    "preview": null,
+    "status": "locked"
+  },
+  {
+    "id": "happy-birthday-yummo",
+    "name": "구연시",
+    "description": "비공개",
+    "url": "https://jonathanblackdoctor.github.io/happy-birthday-yummo/",
+    "preview": null,
+    "status": "locked"
+  }
+]
